@@ -1,0 +1,172 @@
+{
+  "sensitivity": {
+    "geant23": {
+      "open": {
+        "qdrops": 7468.4,
+        "bdel_pct": 81.6009082666278,
+        "tail_del_pct": 80.75687400663699,
+        "post_kib": 1548.666015625,
+        "ltfib": 371.6,
+        "alerts": 0,
+        "compressed_flows": 0,
+        "compressed_pct": 0.0,
+        "app_tx_delta_pct": 0.0,
+        "goodput_delta_pct": 0.0,
+        "p95_ms": 307.7122719999996
+      },
+      "s15": {
+        "qdrops": 722.4,
+        "bdel_pct": 97.57822454571742,
+        "tail_del_pct": 99.61645232229792,
+        "post_kib": 648.7677734375,
+        "ltfib": 26.2,
+        "alerts": 14.2,
+        "compressed_flows": 29.4,
+        "compressed_pct": 73.5,
+        "app_tx_delta_pct": -24.260770515081063,
+        "goodput_delta_pct": -9.10868565001789,
+        "p95_ms": 208.4872470000002
+      },
+      "s30": {
+        "qdrops": 265,
+        "bdel_pct": 99.0118810825673,
+        "tail_del_pct": 100.0,
+        "post_kib": 488.2818359375,
+        "ltfib": 27.8,
+        "alerts": 9,
+        "compressed_flows": 29.2,
+        "compressed_pct": 73.0,
+        "app_tx_delta_pct": -32.15368691518301,
+        "goodput_delta_pct": -17.43264659270999,
+        "p95_ms": 160.60795960000002
+      },
+      "s45": {
+        "qdrops": 182.4,
+        "bdel_pct": 99.26973601535894,
+        "tail_del_pct": 99.86687965921192,
+        "post_kib": 357.5498046875,
+        "ltfib": 23.4,
+        "alerts": 6.8,
+        "compressed_flows": 28.4,
+        "compressed_pct": 71.0,
+        "app_tx_delta_pct": -35.25728046769756,
+        "goodput_delta_pct": -21.013112826542613,
+        "p95_ms": 159.1228201999998
+      }
+    },
+    "er50": {
+      "open": {
+        "qdrops": 1929.4,
+        "bdel_pct": 96.84995340167754,
+        "tail_del_pct": 96.53333333333332,
+        "post_kib": 1475.6865234375,
+        "ltfib": 610.2,
+        "alerts": 0,
+        "compressed_flows": 0,
+        "compressed_pct": 0.0,
+        "app_tx_delta_pct": 0.0,
+        "goodput_delta_pct": 0.0,
+        "p95_ms": 107.33227679999996
+      },
+      "s15": {
+        "qdrops": 376,
+        "bdel_pct": 99.27257886139056,
+        "tail_del_pct": 100.0,
+        "post_kib": 888.5291015625,
+        "ltfib": 56.8,
+        "alerts": 4.2,
+        "compressed_flows": 20.8,
+        "compressed_pct": 34.66666666666667,
+        "app_tx_delta_pct": -9.408196265781044,
+        "goodput_delta_pct": -7.03546619433758,
+        "p95_ms": 86.70204279999994
+      },
+      "s30": {
+        "qdrops": 57.2,
+        "bdel_pct": 99.86669348326807,
+        "tail_del_pct": 99.86279755779653,
+        "post_kib": 473.589453125,
+        "ltfib": 65.2,
+        "alerts": 2.8,
+        "compressed_flows": 16.6,
+        "compressed_pct": 27.666666666666668,
+        "app_tx_delta_pct": -11.442699457979156,
+        "goodput_delta_pct": -8.598095923394123,
+        "p95_ms": 88.31856820000004
+      },
+      "s45": {
+        "qdrops": 19.6,
+        "bdel_pct": 99.9583799396196,
+        "tail_del_pct": 100.0,
+        "post_kib": 254.6353515625,
+        "ltfib": 14.2,
+        "alerts": 1.6,
+        "compressed_flows": 14,
+        "compressed_pct": 23.333333333333332,
+        "app_tx_delta_pct": -12.353321258666805,
+        "goodput_delta_pct": -9.465723853541085,
+        "p95_ms": 63.4693512000002
+      }
+    }
+  },
+  "false_escalation": {
+    "geant23_burst": {
+      "open": {
+        "qdrops": 2.6,
+        "bdel_pct": 99.96623047699453,
+        "alerts": 0,
+        "compressed_flows": 0,
+        "compressed_pct": 0.0,
+        "app_tx_delta_pct": 0.0,
+        "p95_ms": 38.50687399999986
+      },
+      "spine": {
+        "qdrops": 0,
+        "bdel_pct": 100.0,
+        "alerts": 1.2,
+        "compressed_flows": 11.2,
+        "compressed_pct": 27.999999999999996,
+        "app_tx_delta_pct": -6.8453343479501605,
+        "p95_ms": 36.14249320000002
+      },
+      "eager": {
+        "qdrops": 0,
+        "bdel_pct": 100.0,
+        "alerts": 4,
+        "compressed_flows": 18.8,
+        "compressed_pct": 47.0,
+        "app_tx_delta_pct": -13.115190716256064,
+        "p95_ms": 34.41612280000034
+      }
+    },
+    "er50_burst": {
+      "open": {
+        "qdrops": 0,
+        "bdel_pct": 100.0,
+        "alerts": 0,
+        "compressed_flows": 0,
+        "compressed_pct": 0.0,
+        "app_tx_delta_pct": 0.0,
+        "p95_ms": 24.64533339999998
+      },
+      "spine": {
+        "qdrops": 0,
+        "bdel_pct": 100.0,
+        "alerts": 0,
+        "compressed_flows": 0,
+        "compressed_pct": 0.0,
+        "app_tx_delta_pct": 0.0,
+        "p95_ms": 24.64533339999998
+      },
+      "eager": {
+        "qdrops": 0,
+        "bdel_pct": 100.0,
+        "alerts": 0.6,
+        "compressed_flows": 6.4,
+        "compressed_pct": 10.666666666666668,
+        "app_tx_delta_pct": -3.2799885109863647,
+        "p95_ms": 24.64533339999982
+      }
+    }
+  }
+}

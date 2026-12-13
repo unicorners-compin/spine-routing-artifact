@@ -1,0 +1,8 @@
+{
+  "suite": "E",
+  "expected": 100,
+  "valid": 100,
+  "missing": 0,
+  "passed": true,
+  "errors": []
+}

@@ -1,0 +1,104 @@
+{
+  "abilene12": {
+    "open": {
+      "conv_pct": 0.0,
+      "bdel_pct": 90.6066154817822,
+      "tail_del_pct": 89.54481688201652,
+      "p95_ms": 298.6707646000008,
+      "qdrops": 2371.6,
+      "post_kib": 432.3478515625,
+      "tfib": 160.2,
+      "ltfib": 133.8,
+      "loops_pct": 0.0,
+      "reach_pct": 100.0,
+      "alerts": 0,
+      "alerted_nodes": 0,
+      "compressed_flows": 0,
+      "first_alert_s": -1.0
+    },
+    "closed": {
+      "conv_pct": 40.0,
+      "bdel_pct": 99.5119018369145,
+      "tail_del_pct": 99.91952138739346,
+      "p95_ms": 140.3079712,
+      "qdrops": 88.6,
+      "post_kib": 71.6494140625,
+      "tfib": 7.4,
+      "ltfib": 5,
+      "loops_pct": 0.0,
+      "reach_pct": 100.0,
+      "alerts": 5.8,
+      "alerted_nodes": 3.8,
+      "compressed_flows": 22.8,
+      "first_alert_s": 4.77
+    }
+  },
+  "geant23": {
+    "open": {
+      "conv_pct": 0.0,
+      "bdel_pct": 81.6009082666278,
+      "tail_del_pct": 80.75687400663699,
+      "p95_ms": 307.7122719999996,
+      "qdrops": 7468.4,
+      "post_kib": 1548.666015625,
+      "tfib": 689,
+      "ltfib": 371.6,
+      "loops_pct": 0.0,
+      "reach_pct": 100.0,
+      "alerts": 0,
+      "alerted_nodes": 0,
+      "compressed_flows": 0,
+      "first_alert_s": -1.0
+    },
+    "closed": {
+      "conv_pct": 20.0,
+      "bdel_pct": 99.0118810825673,
+      "tail_del_pct": 100.0,
+      "p95_ms": 160.60795960000002,
+      "qdrops": 265,
+      "post_kib": 488.2818359375,
+      "tfib": 40.6,
+      "ltfib": 27.8,
+      "loops_pct": 0.0,
+      "reach_pct": 100.0,
+      "alerts": 9,
+      "alerted_nodes": 6.2,
+      "compressed_flows": 29.2,
+      "first_alert_s": 4.68
+    }
+  },
+  "er50": {
+    "open": {
+      "conv_pct": 20.0,
+      "bdel_pct": 96.84995340167754,
+      "tail_del_pct": 96.53333333333332,
+      "p95_ms": 107.33227679999996,
+      "qdrops": 1929.4,
+      "post_kib": 1475.6865234375,
+      "tfib": 851.8,
+      "ltfib": 610.2,
+      "loops_pct": 0.0163265306122449,
+      "reach_pct": 99.98367346938775,
+      "alerts": 0,
+      "alerted_nodes": 0,
+      "compressed_flows": 0,
+      "first_alert_s": -1.0
+    },
+    "closed": {
+      "conv_pct": 20.0,
+      "bdel_pct": 99.86669348326807,
+      "tail_del_pct": 99.86279755779653,
+      "p95_ms": 88.31856820000004,
+      "qdrops": 57.2,
+      "post_kib": 473.589453125,
+      "tfib": 89.6,
+      "ltfib": 65.2,
+      "loops_pct": 0.0,
+      "reach_pct": 100.0,
+      "alerts": 2.8,
+      "alerted_nodes": 1.4,
+      "compressed_flows": 16.6,
+      "first_alert_s": 4.3
+    }
+  }
+}
